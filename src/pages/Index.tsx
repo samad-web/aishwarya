@@ -1,16 +1,40 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import Hero from "@/components/Hero";
+import Section from "@/components/Section";
+import PracticeAreas from "@/components/PracticeAreas";
+import ContactInfo from "@/components/ContactInfo";
+import StickyActionBar from "@/components/StickyActionBar";
+import { lawyerData } from "@/lib/lawyer-data";
 
-// IMPORTANT: Fully REPLACE this with your own code
-const PlaceholderIndex = () => {
-  // PLACEHOLDER: Replace this entire return statement with the user's app.
-  // The inline background color is intentionally not part of the design system.
-  return (
-    <div className="flex min-h-screen items-center justify-center" style={{ backgroundColor: '#fcfbf8' }}>
-      <img data-lovable-blank-page-placeholder="REMOVE_THIS" src="/placeholder.svg" alt="Your app will live here!" />
-    </div>
-  );
-};
+const Index = () => (
+  <div className="min-h-screen bg-background max-w-lg mx-auto pb-28">
+    <Hero />
 
-const Index = PlaceholderIndex;
+    <div className="w-16 h-px bg-border mx-auto" />
+
+    <Section title="Background">
+      <p className="text-sm leading-relaxed text-muted-foreground font-sans">
+        {lawyerData.origin}
+      </p>
+    </Section>
+
+    <div className="w-16 h-px bg-border mx-auto" />
+
+    <PracticeAreas />
+
+    <div className="w-16 h-px bg-border mx-auto" />
+
+    <Section title="About">
+      <p className="text-sm leading-relaxed text-muted-foreground font-sans">
+        {lawyerData.about}
+      </p>
+    </Section>
+
+    <div className="w-16 h-px bg-border mx-auto" />
+
+    <ContactInfo />
+
+    <StickyActionBar />
+  </div>
+);
 
 export default Index;
