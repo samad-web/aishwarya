@@ -1,4 +1,4 @@
-import { Download, Phone, MessageCircle, Mail } from "lucide-react";
+import { Download, Phone, MessageCircle, Mail, Instagram } from "lucide-react";
 import { lawyerData, downloadVCard } from "@/lib/lawyer-data";
 import { motion } from "framer-motion";
 
