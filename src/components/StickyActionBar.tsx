@@ -24,6 +24,11 @@ const actions = [
     label: "Email",
     onClick: () => window.open(`mailto:${lawyerData.email}`),
   },
+  {
+    icon: Instagram,
+    label: "Instagram",
+    onClick: () => window.open(`https://instagram.com/${lawyerData.instagram}`, "_blank"),
+  },
 ];
 
 const StickyActionBar = () => (

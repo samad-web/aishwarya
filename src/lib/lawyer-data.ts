@@ -9,6 +9,7 @@ export const lawyerData = {
   organization: "Sharma & Associates",
   address: "312, Legal Chambers, MG Road, Mumbai 400001",
   linkedin: "https://linkedin.com/in/rajeshsharma",
+  instagram: "rajeshsharma.law",
   origin:
     "With over 18 years of distinguished practice across High Courts and District Courts, Rajesh K. Sharma has built a reputation for unwavering commitment to his clients and meticulous legal strategy.",
   about:
