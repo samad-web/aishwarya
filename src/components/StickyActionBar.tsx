@@ -1,4 +1,4 @@
-import { Download, Phone, MessageCircle, Mail } from "lucide-react";
+import { Download, Phone, MessageCircle, Mail, Instagram } from "lucide-react";
 import { lawyerData, downloadVCard } from "@/lib/lawyer-data";
 import { motion } from "framer-motion";
 
@@ -23,6 +23,11 @@ const actions = [
     icon: Mail,
     label: "Email",
     onClick: () => window.open(`mailto:${lawyerData.email}`),
+  },
+  {
+    icon: Instagram,
+    label: "Instagram",
+    onClick: () => window.open(`https://instagram.com/${lawyerData.instagram}`, "_blank"),
   },
 ];
 
