@@ -1,13 +1,14 @@
 import { Download, Phone, MessageCircle, Mail, Instagram } from "lucide-react";
 import { lawyerData, downloadVCard } from "@/lib/lawyer-data";
 import { motion } from "framer-motion";
+import { toast } from "sonner";
 
-const actions = [
-  {
-    icon: Download,
-    label: "Save",
-    onClick: () => downloadVCard(),
-  },
+const handleSave = () => {
+  downloadVCard();
+  toast.success("Contact Saved Successfully", { duration: 2500 });
+};
+
+const quickActions = [
   {
     icon: Phone,
     label: "Call",
@@ -26,41 +27,46 @@ const actions = [
   },
   {
     icon: Instagram,
-    label: "Instagram",
-    onClick: () => window.open(`https://instagram.com/${lawyerData.instagram}`, "_blank"),
+    label: "Follow",
+    onClick: () =>
+      window.open(lawyerData.instagramUrl, "_blank"),
   },
 ];
 
 const StickyActionBar = () => (
   <motion.div
-    initial={{ y: 60, opacity: 0 }}
+    initial={{ y: 80, opacity: 0 }}
     animate={{ y: 0, opacity: 1 }}
-    transition={{ delay: 0.8, duration: 0.4 }}
-    className="fixed bottom-0 left-0 right-0 z-50 bg-card/90 backdrop-blur-lg border-t border-border shadow-elevated"
+    transition={{ delay: 0.9, duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
+    className="fixed bottom-4 left-3 right-3 z-50 max-w-lg mx-auto"
   >
-    <div className="max-w-lg mx-auto flex flex-col gap-2 py-3 px-4">
-      {/* Save Contact — prominent wide button */}
-      <button
-        onClick={actions[0].onClick}
-        className="flex items-center justify-center gap-2 w-full py-2.5 rounded-xl bg-primary text-primary-foreground font-sans font-medium text-sm active:scale-[0.98] transition-transform"
+    <div className="bg-card/95 backdrop-blur-xl border border-border/80 rounded-[22px] shadow-elevated px-4 py-3 flex flex-col gap-2.5">
+      {/* Save Contact CTA */}
+      <motion.button
+        onClick={handleSave}
+        whileTap={{ scale: 0.97 }}
+        className="flex items-center justify-center gap-2.5 w-full py-3 rounded-[14px] bg-olive-dark text-white font-sans font-semibold text-[13px] tracking-wide shadow-md active:shadow-sm transition-shadow"
       >
-        <Download className="w-5 h-5" />
+        <Download className="w-4.5 h-4.5" />
         Save Contact
-      </button>
+      </motion.button>
 
-      {/* Other actions row */}
-      <div className="flex justify-around">
-        {actions.slice(1).map(({ icon: Icon, label, onClick }) => (
-          <button
+      {/* Quick action pills — on-theme */}
+      <div className="flex justify-between gap-2">
+        {quickActions.map(({ icon: Icon, label, onClick }) => (
+          <motion.button
             key={label}
             onClick={onClick}
-            className="flex flex-col items-center gap-1 text-foreground hover:text-primary transition-colors active:scale-95"
+            whileTap={{ scale: 0.88 }}
+            className="flex-1 flex flex-col items-center gap-1 group"
           >
-            <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-              <Icon className="w-5 h-5 text-primary" />
+            <div className="w-10 h-10 rounded-xl bg-primary/8 group-hover:bg-primary/15 group-active:bg-primary/20 flex items-center justify-center transition-colors duration-200">
+              <Icon className="w-[18px] h-[18px] text-primary/70 group-hover:text-primary transition-colors duration-200" />
             </div>
-            <span className="text-[10px] font-sans font-medium">{label}</span>
-          </button>
+            <span className="text-[9px] font-sans font-semibold text-muted-foreground">
+              {label}
+            </span>
+          </motion.button>
         ))}
       </div>
     </div>

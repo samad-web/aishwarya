@@ -1,0 +1,17 @@
+{
+  "name": "Aishwarya Sriramadesikan — Lawgicstratum",
+  "short_name": "Lawgicstratum",
+  "description": "Advocate & Legal Consultant — Corporate law, civil litigation & legal advisory in Chennai.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f2ede5",
+  "theme_color": "#3a4422",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ]
+}
