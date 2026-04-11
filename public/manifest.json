@@ -7,11 +7,5 @@
   "background_color": "#f2ede5",
   "theme_color": "#47060C",
   "orientation": "portrait",
-  "icons": [
-    {
-      "src": "/favicon.ico",
-      "sizes": "48x48",
-      "type": "image/x-icon"
-    }
-  ]
+  "icons": []
 }
