@@ -17,7 +17,7 @@ const icons = [Building2, Scale, Lightbulb, FileSignature, Handshake, Landmark];
  */
 const cardStyles = [
   {
-    bg: "bg-[hsl(80_45%_22%)]",
+    bg: "bg-[hsl(354_85%_10%)]",
     text: "text-white",
     sub: "text-white/50",
     iconBg: "bg-white/10",
@@ -25,27 +25,27 @@ const cardStyles = [
   },
   {
     bg: "bg-[hsl(38_28%_84%)]",
-    text: "text-[hsl(80_30%_15%)]",
-    sub: "text-[hsl(80_20%_30%/0.6)]",
-    iconBg: "bg-[hsl(80_30%_15%/0.07)]",
-    iconColor: "text-[hsl(80_30%_15%/0.55)]",
+    text: "text-[hsl(354_30%_15%)]",
+    sub: "text-[hsl(354_20%_30%/0.6)]",
+    iconBg: "bg-[hsl(354_30%_15%/0.07)]",
+    iconColor: "text-[hsl(354_30%_15%/0.55)]",
   },
   {
-    bg: "bg-[hsl(80_25%_68%)]",
-    text: "text-[hsl(80_30%_15%)]",
-    sub: "text-[hsl(80_25%_20%/0.55)]",
-    iconBg: "bg-[hsl(80_30%_15%/0.07)]",
-    iconColor: "text-[hsl(80_30%_15%/0.5)]",
+    bg: "bg-[hsl(354_40%_68%)]",
+    text: "text-[hsl(354_30%_15%)]",
+    sub: "text-[hsl(354_25%_20%/0.55)]",
+    iconBg: "bg-[hsl(354_30%_15%/0.07)]",
+    iconColor: "text-[hsl(354_30%_15%/0.5)]",
   },
   {
-    bg: "bg-[hsl(80_40%_28%)]",
+    bg: "bg-[hsl(354_75%_20%)]",
     text: "text-white",
     sub: "text-white/50",
     iconBg: "bg-white/10",
     iconColor: "text-white/75",
   },
   {
-    bg: "bg-[hsl(80_35%_36%)]",
+    bg: "bg-[hsl(354_65%_28%)]",
     text: "text-white",
     sub: "text-white/50",
     iconBg: "bg-white/10",
@@ -53,10 +53,10 @@ const cardStyles = [
   },
   {
     bg: "bg-[hsl(36_25%_78%)]",
-    text: "text-[hsl(80_30%_15%)]",
-    sub: "text-[hsl(80_20%_30%/0.6)]",
-    iconBg: "bg-[hsl(80_30%_15%/0.07)]",
-    iconColor: "text-[hsl(80_30%_15%/0.55)]",
+    text: "text-[hsl(354_30%_15%)]",
+    sub: "text-[hsl(354_20%_30%/0.6)]",
+    iconBg: "bg-[hsl(354_30%_15%/0.07)]",
+    iconColor: "text-[hsl(354_30%_15%/0.55)]",
   },
 ];
 
@@ -88,7 +88,7 @@ const PracticeAreas = () => (
             whileTap={{ scale: 0.97 }}
             className={`relative overflow-hidden rounded-2xl p-4 pb-5 cursor-default flex flex-col ${s.bg}`}
             style={{
-              boxShadow: "0 3px 16px -5px hsl(80 30% 15% / 0.12)",
+              boxShadow: "0 3px 16px -5px hsl(354 30% 15% / 0.12)",
             }}
           >
             {/* Subtle decorative blob */}

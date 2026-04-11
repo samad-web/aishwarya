@@ -44,7 +44,7 @@ const contactItems = [
   {
     icon: Globe,
     href: lawyerData.website,
-    text: "lawgicstratum.com",
+    text: "LEXION.com",
     copyable: false,
   },
   {

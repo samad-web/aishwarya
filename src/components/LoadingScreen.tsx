@@ -168,7 +168,7 @@ const LoadingScreen = ({ onComplete }: Props) => {
       <motion.div
         key="loader"
         className="fixed inset-0 z-[100] flex flex-col items-center justify-center"
-        style={{ backgroundColor: "hsl(80 45% 22%)" }}
+        style={{ backgroundColor: "hsl(354 85% 10%)" }}
         exit={{ opacity: 0, scale: 1.05 }}
         transition={{ duration: 0.7, ease: "easeInOut" }}
         animate={

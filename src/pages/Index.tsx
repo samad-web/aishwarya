@@ -2,13 +2,10 @@ import { useState, useCallback } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import Hero, { ScrollProgress } from "@/components/Hero";
 import Section from "@/components/Section";
-import Milestones from "@/components/Milestones";
 import PracticeAreas from "@/components/PracticeAreas";
-import Testimonial from "@/components/Testimonial";
 import ContactInfo from "@/components/ContactInfo";
 import StickyActionBar from "@/components/StickyActionBar";
 import LoadingScreen from "@/components/LoadingScreen";
-import { lawyerData } from "@/lib/lawyer-data";
 
 function OrnamentalDivider() {
   return (
@@ -44,14 +41,9 @@ const Index = () => {
 
           {/* Origin story */}
           <Section title="The Story" subtitle="How it all began">
-            <p className="text-[13px] leading-[1.8] text-muted-foreground font-sans">
-              {lawyerData.origin}
-            </p>
+            <span className="text-[13px] leading-[1.8] text-muted-foreground font-sans">
+              I Aishwarya Sriramadesikan chose the law not as a career but as a calling, with my sharp legal mind honed through year of practice, I have built a reputation for unwavering dedication to my clients and meticulous courtroom strategy across courts in Tamil Nadu and beyond driven with deep-rooted passion for justice            </span>
           </Section>
-
-          <OrnamentalDivider />
-
-          <Milestones />
 
           <OrnamentalDivider />
 
@@ -61,14 +53,10 @@ const Index = () => {
 
           {/* Philosophy / About */}
           <Section title="The Practice" subtitle="What drives us">
-            <p className="text-[13px] leading-[1.8] text-muted-foreground font-sans">
-              {lawyerData.about}
-            </p>
+            <span className="text-[13px] leading-[1.8] text-muted-foreground font-sans">
+              Today, LEXION stands as a trusted name in legal counsel — where strategy meets integrity. Aishwarya leads a focused practice built on one belief: every client deserves counsel that is not just competent, but courageous. Whether navigating complex corporate structures or representing families in critical disputes, the approach remains the same — meticulous preparation, fearless advocacy, and absolute transparency.
+            </span>
           </Section>
-
-          <OrnamentalDivider />
-
-          <Testimonial />
 
           <OrnamentalDivider />
 
@@ -77,7 +65,7 @@ const Index = () => {
           {/* Footer stamp */}
           <div className="text-center pt-4 pb-2">
             <p className="text-[9px] font-sans tracking-[0.2em] uppercase text-muted-foreground/50">
-              {lawyerData.organization} &middot; Est. 2010
+              LEXION &middot; 2026
             </p>
           </div>
 

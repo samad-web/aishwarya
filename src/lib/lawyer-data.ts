@@ -5,8 +5,8 @@ export const lawyerData = {
   phone: "+91 98416 32775",
   email: "aishumathy@gmail.com",
   whatsapp: "919841632775",
-  website: "https://lawgicstratum.com",
-  organization: "Lawgicstratum",
+  website: "https://LEXION.com",
+  organization: "LEXION",
   address: "Chennai, Tamil Nadu, India",
   linkedin: "https://linkedin.com/in/aishwaryasriramadesikan",
   instagram: "aishwarya_sriram",
@@ -20,14 +20,14 @@ export const lawyerData = {
   ],
 
   origin:
-    "Driven by a deep-rooted passion for justice, Aishwarya Sriramadesikan chose the law not as a career but as a calling. With a sharp legal mind honed through years of rigorous practice, she has built a reputation for unwavering dedication to her clients and meticulous courtroom strategy across courts in Tamil Nadu and beyond.",
+    "I Aishwarya Sriramadesikan chose the law not as a career but as a calling, with my sharp legal mind honed through year of practice, I have built a reputation for unwavering dedication to my clients and meticulous courtroom strategy across courts in Tamil Nadu and beyond driven with deep-rooted passion for justice",
 
   about:
-    "Today, Lawgicstratum stands as a trusted name in legal counsel — where strategy meets integrity. Aishwarya leads a focused practice built on one belief: every client deserves counsel that is not just competent, but courageous. Whether navigating complex corporate structures or representing families in critical disputes, the approach remains the same — meticulous preparation, fearless advocacy, and absolute transparency.",
+    "Today, LEXION stands as a trusted name in legal counsel — where strategy meets integrity. Aishwarya leads a focused practice built on one belief: every client deserves counsel that is not just competent, but courageous. Whether navigating complex corporate structures or representing families in critical disputes, the approach remains the same — meticulous preparation, fearless advocacy, and absolute transparency.",
 
   milestones: [
     { year: "2006", event: "Enrolled at Bar Council of Tamil Nadu" },
-    { year: "2010", event: "Founded Lawgicstratum" },
+    { year: "2010", event: "Founded LEXION" },
     { year: "2015", event: "First landmark victory at Madras High Court" },
     { year: "2019", event: "Recognized among Top Corporate Lawyers in Chennai" },
     { year: "2023", event: "Expanded practice to NCLT & Arbitration tribunals" },
@@ -69,7 +69,7 @@ export const lawyerData = {
     },
     {
       quote:
-        "We were on the brink of losing everything. Lawgicstratum turned a hopeless situation into a landmark settlement in our favour.",
+        "We were on the brink of losing everything. LEXION turned a hopeless situation into a landmark settlement in our favour.",
       author: "Dr. Vikram Rao",
       role: "Founder, MedTech Labs",
     },
@@ -92,6 +92,7 @@ export const lawyerData = {
     "Madras High Court",
     "NCLT Chennai Bench",
     "District & Sessions Courts",
+    "DRT",
   ],
 };
 

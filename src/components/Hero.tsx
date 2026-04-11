@@ -72,7 +72,7 @@ const Hero = () => (
       {/* Animated gradient blobs */}
       <motion.div
         className="absolute -top-20 -right-20 w-60 h-60 rounded-full"
-        style={{ background: "radial-gradient(circle, hsl(80 35% 30% / 0.4) 0%, transparent 70%)" }}
+        style={{ background: "radial-gradient(circle, hsl(354 60% 25% / 0.4) 0%, transparent 70%)" }}
         animate={{ x: [0, 15, 0], y: [0, 10, 0] }}
         transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
       />
@@ -163,11 +163,11 @@ const Hero = () => (
         transition={{ delay: 0.85, duration: 0.5 }}
         className="mt-8 w-full grid grid-cols-3 gap-2"
       >
-        {lawyerData.stats.map((stat) => (
+        {/* {lawyerData.stats.map((stat) => (
           <div
             key={stat.label}
             className="flex flex-col items-center py-4 px-2 rounded-2xl bg-card border border-border/60"
-            style={{ boxShadow: "0 2px 12px -3px hsl(80 30% 20% / 0.05)" }}
+            style={{ boxShadow: "0 2px 12px -3px hsl(354 30% 20% / 0.05)" }}
           >
             <span className="text-xl font-serif font-bold text-foreground">
               <AnimatedNumber value={stat.value} suffix={stat.suffix} />
@@ -176,7 +176,7 @@ const Hero = () => (
               {stat.label}
             </span>
           </div>
-        ))}
+        ))} */}
       </motion.div>
     </div>
   </section>

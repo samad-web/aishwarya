@@ -7,24 +7,24 @@
 @layer base {
   :root {
     --background: 40 33% 95%;
-    --foreground: 80 30% 15%;
+    --foreground: 354 30% 15%;
 
     --card: 40 30% 97%;
-    --card-foreground: 80 30% 15%;
+    --card-foreground: 354 30% 15%;
 
     --popover: 40 30% 97%;
-    --popover-foreground: 80 30% 15%;
+    --popover-foreground: 354 30% 15%;
 
-    --primary: 80 42% 30%;
+    --primary: 354 84% 15%;
     --primary-foreground: 40 33% 97%;
 
     --secondary: 38 30% 88%;
-    --secondary-foreground: 80 30% 20%;
+    --secondary-foreground: 354 30% 20%;
 
     --muted: 38 20% 91%;
-    --muted-foreground: 80 10% 45%;
+    --muted-foreground: 354 10% 45%;
 
-    --accent: 80 35% 38%;
+    --accent: 354 65% 30%;
     --accent-foreground: 40 33% 97%;
 
     --destructive: 0 84.2% 60.2%;
@@ -32,13 +32,13 @@
 
     --border: 38 20% 85%;
     --input: 38 20% 85%;
-    --ring: 80 42% 30%;
+    --ring: 354 84% 15%;
 
     --radius: 1rem;
 
-    --olive: 80 42% 30%;
-    --olive-light: 80 35% 45%;
-    --olive-dark: 80 45% 22%;
+    --olive: 354 84% 15%;
+    --olive-light: 354 60% 30%;
+    --olive-dark: 354 85% 10%;
     --beige: 40 33% 95%;
     --beige-dark: 38 25% 88%;
     --warm: 30 20% 92%;
@@ -46,9 +46,9 @@
     --font-serif: 'Playfair Display', Georgia, serif;
     --font-sans: 'Inter', system-ui, sans-serif;
 
-    --shadow-soft: 0 2px 20px -4px hsl(80 30% 20% / 0.08);
-    --shadow-card: 0 4px 30px -8px hsl(80 30% 20% / 0.10);
-    --shadow-elevated: 0 8px 40px -12px hsl(80 30% 20% / 0.14);
+    --shadow-soft: 0 2px 20px -4px hsl(354 30% 20% / 0.08);
+    --shadow-card: 0 4px 30px -8px hsl(354 30% 20% / 0.10);
+    --shadow-elevated: 0 8px 40px -12px hsl(354 30% 20% / 0.14);
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
@@ -99,9 +99,9 @@
   }
   .bg-depth {
     background:
-      radial-gradient(ellipse at 15% 0%, hsl(80 35% 45% / 0.06) 0%, transparent 50%),
+      radial-gradient(ellipse at 15% 0%, hsl(354 60% 30% / 0.06) 0%, transparent 50%),
       radial-gradient(ellipse at 85% 30%, hsl(38 30% 80% / 0.08) 0%, transparent 40%),
-      radial-gradient(ellipse at 50% 80%, hsl(80 35% 45% / 0.04) 0%, transparent 50%),
+      radial-gradient(ellipse at 50% 80%, hsl(354 60% 30% / 0.04) 0%, transparent 50%),
       hsl(var(--background));
   }
   .bg-olive-dark {
